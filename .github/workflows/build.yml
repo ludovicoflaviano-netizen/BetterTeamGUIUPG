@@ -16,7 +16,6 @@ jobs:
       - name: Checkout plugin
         uses: actions/checkout@v4
 
-      # BetterTeamGUI uses a Gradle composite build located at ../LimeFrameGUI.
       - name: Checkout LimeFrameGUI dependency
         uses: actions/checkout@v4
         with:
@@ -27,11 +26,15 @@ jobs:
       - name: Link composite build dependency
         run: ln -s "$GITHUB_WORKSPACE/LimeFrameGUI" "$GITHUB_WORKSPACE/../LimeFrameGUI"
 
-      - name: Set up Java 21
+      # The plugin uses Java 21, but its included LimeFrameGUI build requests Java 8.
+      # Install both toolchains so Gradle can resolve both without downloading toolchains.
+      - name: Set up Java 8 and 21
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: |
+            8
+            21
           cache: gradle
 
       - name: Set up Gradle
@@ -39,7 +42,7 @@ jobs:
         with:
           gradle-version: '8.14.4'
 
-      - name: Verify Paper API dependency
+      - name: Verify build dependencies
         run: |
           grep -n "paper-api" gradle/libs.versions.toml
           test -d ../LimeFrameGUI
