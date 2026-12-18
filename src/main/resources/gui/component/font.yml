@@ -1,13 +1,8 @@
-# This file allows you to define custom fonts for different Minecraft client versions.
-# You can use these custom fonts to display text in GUIs or messages with unique styles.
-# The keys '19' and '16' refer to Minecraft versions 1.19+ and 1.16+ respectively.
-# Each letter, number, or special character can be mapped to a custom unicode character.
-# If no version is specified for given client version it will used default font
-# Currently it doesn't support cas sensitive (i.e 'A' is treat as same as 'a')
+# DonutSMP-inspired small-cap typography.
+# These are Unicode characters, not a custom resource-pack font.
+# Some client font packs may render individual glyphs differently.
 
-# Font applied for Minecraft 1.19+
 '1_19':
-  # Letters
   a: "ᴀ"
   b: "ʙ"
   c: "ᴄ"
@@ -26,7 +21,7 @@
   p: "ᴘ"
   q: "ǫ"
   r: "ʀ"
-  s: "s"
+  s: "ꜱ"
   t: "ᴛ"
   u: "ᴜ"
   v: "ᴠ"
@@ -34,8 +29,6 @@
   x: "x"
   y: "ʏ"
   z: "ᴢ"
-
-  # Numbers
   "0": "𝟬"
   "1": "𝟭"
   "2": "𝟮"
@@ -46,13 +39,9 @@
   "7": "𝟳"
   "8": "𝟴"
   "9": "𝟵"
-
-  # Special
   "@": "＠"
 
-# Font applied for Minecraft 1.16+
 '1_16':
-  # Letters
   a: "ᴀ"
   b: "ʙ"
   c: "ᴄ"
@@ -71,7 +60,7 @@
   p: "ᴘ"
   q: "ǫ"
   r: "ʀ"
-  s: "s"
+  s: "ꜱ"
   t: "ᴛ"
   u: "ᴜ"
   v: "ᴠ"
