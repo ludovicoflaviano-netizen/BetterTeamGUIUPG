@@ -1,7 +1,7 @@
 main:
   title: "lang.members_view_title"
   rows: 6
-  font-title: false
+  font-title: true
   font-name: true
   font-lore: true
   inherit:
