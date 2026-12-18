@@ -4,14 +4,15 @@ main:
     title:
       font: true
       weight: [BOLD]
-      prefix: "["
-      suffix: "<reset>]"
+      prefix: "<gold>✦ "
+      suffix: " ✦<reset>"
     name:
       weight: [BOLD]
       case: UPPERCASE
+      prefix: "<white>"
     lore:
       font: true
-      prefix: "<gray>"
+      prefix: "<dark_gray>» <gray>"
       wrap-length: 45
   pattern:
     default:
@@ -43,23 +44,20 @@ main:
         - "B . . . . . . . B"
         - "B P B P B P B P P"
 
-
-
 background_blue:
   name: " "
   char: "B"
-  item: LIGHT_BLUE_STAINED_GLASS_PANE
+  item: BLACK_STAINED_GLASS_PANE
   flags: [ HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP ]
 
 background_purple:
   name: " "
   char: "P"
-  item: PURPLE_STAINED_GLASS_PANE
+  item: GRAY_STAINED_GLASS_PANE
   flags: [ HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP ]
 
 background_white:
   name: " "
   char: "W"
-  item: WHITE_STAINED_GLASS_PANE
+  item: YELLOW_STAINED_GLASS_PANE
   flags: [ HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP ]
-
