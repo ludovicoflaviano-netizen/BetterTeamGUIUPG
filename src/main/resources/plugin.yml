@@ -1,7 +1,7 @@
 name: BetterTeamGUI
 version: '${version}'
 main: me.justlime.betterTeamGUI.BetterTeamGUI
-api-version: '1.13'
+api-version: '1.21.11'
 description: "A DonutSMP-inspired GUI addon for BetterTeams"
 author: Yashvardhan
 website: https://github.com/ludovicoflaviano-netizen/BetterTeamGUIUPG
