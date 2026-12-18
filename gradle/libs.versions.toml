@@ -2,7 +2,7 @@
 kotlin = "2.3.0"
 shadow = "9.3.1"
 ideaExt = "1.1.9"
-spigotApi = "1.20-R0.1-SNAPSHOT"
+spigotApi = "1.21.11-R0.1-SNAPSHOT"
 betterteams = "5.1.2"
 folialib = "0.5.1"
 bstats = "3.1.0"
@@ -14,7 +14,7 @@ placeholderapi = "2.11.6"
 gson = "2.10.1"
 
 [libraries]
-spigot-api = { group = "org.spigotmc", name = "spigot-api", version.ref = "spigotApi" }
+spigot-api = { group = "io.papermc.paper", name = "paper-api", version.ref = "spigotApi" }
 betterteams = { group = "com.github.booksaw.BetterTeams", name = "betterteams", version.ref = "betterteams" }
 kotlin-stdlib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib", version.ref = "kotlin" }
 folialib = { group = "com.tcoded", name = "FoliaLib", version.ref = "folialib" }
@@ -32,4 +32,3 @@ gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
 idea-ext = { id = "org.jetbrains.gradle.plugin.idea-ext", version.ref = "ideaExt" }
-
