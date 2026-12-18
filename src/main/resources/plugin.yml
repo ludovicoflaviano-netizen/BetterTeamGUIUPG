@@ -1,10 +1,10 @@
 name: BetterTeamGUI
-version: '2.3'
+version: '${version}'
 main: me.justlime.betterTeamGUI.BetterTeamGUI
 api-version: '1.13'
-description: "A Addon plugin for BetterTeams (v4.15.2)"
-author: Yashvardhan
-website: https://discord.gg/rVsUJ4keZN
+description: "A DonutSMP-inspired GUI addon for BetterTeams"
+author: Yashvardhan + Void
+website: https://github.com/ludovicoflaviano-netizen/BetterTeamGUIUPG
 folia-supported: true
 
 softdepend:
@@ -56,4 +56,3 @@ permissions:
   betterteamgui.admin.reload:
     description: Allows the player to use admin commands
     default: op
-
