@@ -32,23 +32,20 @@ main:
         - ". P B P B P B P ."
         - ". . . . . . . . ."
 
-
-
 background_R_blue:
   name: "<reset> "
   char: "B"
-  item: LIGHT_BLUE_STAINED_GLASS_PANE
+  item: BLACK_STAINED_GLASS_PANE
   flags: [ HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP ]
 
 background_L_purple:
   name: "<reset> "
   char: "P"
-  item: PURPLE_STAINED_GLASS_PANE
+  item: GRAY_STAINED_GLASS_PANE
   flags: [ HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP ]
 
 background_white:
   name: "<reset> "
   char: "W"
-  item: WHITE_STAINED_GLASS_PANE
+  item: YELLOW_STAINED_GLASS_PANE
   flags: [ HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP ]
-
